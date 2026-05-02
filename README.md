@@ -22,12 +22,12 @@ Arayüz: Windows Forms (WinForms)
 🚀 Kurulum ve Çalıştırma
 Bu depoyu (repository) bilgisayarınıza klonlayın veya ZIP olarak indirin.
 
-Visual Studio uygulamasını açın.
+1-Visual Studio uygulamasını açın.
 
-Oto Teknik Servis & Yedek Parça Yönetimi.csproj dosyasını projenize dahil edin.
+2-Oto Teknik Servis & Yedek Parça Yönetimi.csproj dosyasını projenize dahil edin.
 
-Gerekli NuGet paketlerinin (Newtonsoft.Json) yüklü olduğundan emin olun.
+3-Gerekli NuGet paketlerinin (Newtonsoft.Json) yüklü olduğundan emin olun.
 
-F5 tuşuna basarak uygulamayı çalıştırın.
+4-F5 tuşuna basarak uygulamayı çalıştırın.
 
 Geliştirici: Muhammed Emin Aslan
