@@ -1,0 +1,138 @@
+[
+  {
+    "Plaka": "21GH792",
+    "MarkaModel": "HYUNDAI",
+    "MusteriSikayeti": "ÜST KAPAK",
+    "IscilikUcreti": 7000.0,
+    "Durum": "Teslim Edildi",
+    "GirisTarihi": "2026-05-01T11:11:20.313698+03:00",
+    "CikisTarihi": "2026-05-01T11:29:48.1309642+03:00",
+    "KullanilanParcalar": [
+      {
+        "ParcaID": "8afac4cc",
+        "Ad": "ÜST KAPAK",
+        "StokAdedi": 9,
+        "BirimFiyat": 15000.00
+      }
+    ]
+  },
+  {
+    "Plaka": "21GH792",
+    "MarkaModel": "HYUNDAI",
+    "MusteriSikayeti": "BALATA",
+    "IscilikUcreti": 12000.0,
+    "Durum": "Teslim Edildi",
+    "GirisTarihi": "2026-05-01T11:46:13.3317797+03:00",
+    "CikisTarihi": "2026-05-01T11:46:53.7132607+03:00",
+    "KullanilanParcalar": [
+      {
+        "ParcaID": "00a3ed77",
+        "Ad": "BALATA",
+        "StokAdedi": 7,
+        "BirimFiyat": 12000.00
+      }
+    ]
+  },
+  {
+    "Plaka": "21AAU584",
+    "MarkaModel": "FORD",
+    "MusteriSikayeti": "BALATA",
+    "IscilikUcreti": 800.0,
+    "Durum": "Teslim Edildi",
+    "GirisTarihi": "2026-05-01T11:49:13.4669499+03:00",
+    "CikisTarihi": "2026-05-01T11:49:29.4217164+03:00",
+    "KullanilanParcalar": [
+      {
+        "ParcaID": "00a3ed77",
+        "Ad": "BALATA",
+        "StokAdedi": 7,
+        "BirimFiyat": 12000.00
+      }
+    ]
+  },
+  {
+    "Plaka": "12 EFK234",
+    "MarkaModel": "BMW",
+    "MusteriSikayeti": "BALATA",
+    "IscilikUcreti": 5000.0,
+    "Durum": "Teslim Edildi",
+    "GirisTarihi": "2026-05-01T11:58:14.156329+03:00",
+    "CikisTarihi": "2026-05-01T11:58:22.2341993+03:00",
+    "KullanilanParcalar": [
+      {
+        "ParcaID": "00a3ed77",
+        "Ad": "BALATA",
+        "StokAdedi": 6,
+        "BirimFiyat": 12000.00
+      }
+    ]
+  },
+  {
+    "Plaka": "23 DS456",
+    "MarkaModel": "MERCEDES",
+    "MusteriSikayeti": "BALATA",
+    "IscilikUcreti": 6000.0,
+    "Durum": "Teslim Edildi",
+    "GirisTarihi": "2026-05-01T11:58:49.0612961+03:00",
+    "CikisTarihi": "2026-05-01T11:58:53.3806735+03:00",
+    "KullanilanParcalar": [
+      {
+        "ParcaID": "00a3ed77",
+        "Ad": "BALATA",
+        "StokAdedi": 5,
+        "BirimFiyat": 12000.00
+      }
+    ]
+  },
+  {
+    "Plaka": "21 MEA21",
+    "MarkaModel": "BMW",
+    "MusteriSikayeti": "ÜST KAPAK",
+    "IscilikUcreti": 12000.0,
+    "Durum": "Teslim Edildi",
+    "GirisTarihi": "2026-05-01T14:20:07.0978029+03:00",
+    "CikisTarihi": "2026-05-01T14:20:30.2729085+03:00",
+    "KullanilanParcalar": [
+      {
+        "ParcaID": "8afac4cc",
+        "Ad": "ÜST KAPAK",
+        "StokAdedi": 9,
+        "BirimFiyat": 15000.00
+      }
+    ]
+  },
+  {
+    "Plaka": "21 ASL21",
+    "MarkaModel": "BMW",
+    "MusteriSikayeti": "ÜST KAPAK",
+    "IscilikUcreti": 9000.0,
+    "Durum": "Teslim Edildi",
+    "GirisTarihi": "2026-05-01T14:26:08.0174832+03:00",
+    "CikisTarihi": "2026-05-01T14:29:18.6736259+03:00",
+    "KullanilanParcalar": [
+      {
+        "ParcaID": "00a3ed77",
+        "Ad": "BALATA",
+        "StokAdedi": 14,
+        "BirimFiyat": 12000.00
+      }
+    ]
+  },
+  {
+    "Plaka": "21 MES21",
+    "MarkaModel": "PASSAT",
+    "MusteriSikayeti": "ÜST KAPAK",
+    "IscilikUcreti": 7000.0,
+    "Durum": "Teslim Edildi",
+    "GirisTarihi": "2026-05-01T14:30:17.2035678+03:00",
+    "CikisTarihi": "2026-05-01T14:30:27.854805+03:00",
+    "KullanilanParcalar": [
+      {
+        "ParcaID": "8afac4cc",
+        "Ad": "ÜST KAPAK",
+        "StokAdedi": 8,
+        "BirimFiyat": 15000.00
+      }
+    ]
+  }
+]

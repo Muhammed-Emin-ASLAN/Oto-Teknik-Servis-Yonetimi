@@ -1,0 +1,17 @@
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\bin\Debug\Oto Teknik Servis & Yedek Parça Yönetimi.exe.config
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\bin\Debug\Oto Teknik Servis & Yedek Parça Yönetimi.exe
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\bin\Debug\Oto Teknik Servis & Yedek Parça Yönetimi.pdb
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\bin\Debug\Newtonsoft.Json.dll
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\bin\Debug\Newtonsoft.Json.xml
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\obj\Debug\Oto Teknik Servis & Yedek Parça Yönetimi.csproj.AssemblyReference.cache
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\obj\Debug\Oto_Teknik_Servis___Yedek_Parça_Yönetimi.Form1.resources
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\obj\Debug\Oto_Teknik_Servis___Yedek_Parça_Yönetimi.Properties.Resources.resources
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\obj\Debug\Oto Teknik Servis & Yedek Parça Yönetimi.csproj.GenerateResource.cache
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\obj\Debug\Oto Teknik Servis & Yedek Parça Yönetimi.csproj.CoreCompileInputs.cache
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\obj\Debug\Oto Tekn.9AA6079E.Up2Date
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\obj\Debug\Oto Teknik Servis & Yedek Parça Yönetimi.exe
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\obj\Debug\Oto Teknik Servis & Yedek Parça Yönetimi.pdb
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\obj\Debug\Oto Teknik Servis & Yedek Parça Yönetimi.exe.config
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\obj\Debug\Oto_Teknik_Servis___Yedek_Parça_Yönetimi.FormKayit.resources
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\obj\Debug\Oto_Teknik_Servis___Yedek_Parça_Yönetimi.FormStok.resources
+C:\Users\asus\source\repos\Oto Teknik Servis & Yedek Parça Yönetimi\Oto Teknik Servis & Yedek Parça Yönetimi\obj\Debug\Oto_Teknik_Servis___Yedek_Parça_Yönetimi.FormRaporlar.resources
